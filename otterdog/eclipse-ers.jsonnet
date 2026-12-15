@@ -27,7 +27,7 @@ orgs.newOrg('technology.ers', 'eclipse-ers') {
       value: "pass:bots/technology.ers/gpg/secret-subkeys.asc",
     },
     orgs.newOrgSecret('ASC_KEY_ID') {
-      value: "pass:bots/technology.ers/signpath.io/asc-key",
+      value: "pass:bots/technology.ers/signpath.io/asc-key-id",
     },
     orgs.newOrgSecret('ASC_ISSUER_ID') {
       value: "pass:bots/technology.ers/signpath.io/asc-issuer-id",
